@@ -1,0 +1,294 @@
+{
+  "weeklyLetters": [
+    {
+      "id": "letter-2026-w48",
+      "date": "2026-11-29",
+      "weekLabel": "高二 · 第 13 周寄语",
+      "title": "高二不是冲刺赛，而是把根扎深的黄金一年",
+      "content": "闺女，转眼高二第一学期已经过半了。爸爸知道这个阶段课程变难、月考变密，偶尔考得不如意会有点小焦虑，这特别正常。\n\n不要拿某一两次分数定义自己。高二最宝贵的，是弄懂知识背后的逻辑、找到适合自己的作息节奏，再顺便好奇地看看外面世界有哪些有趣的大学专业。爸爸在吉隆坡永远是你最稳的后盾，累了就给爸打视频，或者来这里翻两篇短英语、挑一部寒假要看的喜剧片。",
+      "signOff": "爱你的爸爸 · 写于吉隆坡微风夜"
+    },
+    {
+      "id": "letter-2026-w47",
+      "date": "2026-11-22",
+      "weekLabel": "高二 · 第 12 周寄语",
+      "title": "每天多弄懂一道错题，比熬夜刷三套卷子更有力量",
+      "content": "妈妈说你这周物理/英语都在认真整理错题本，给你点个大大的赞！真正拉大差距的从来不是熬到凌晨两点，而是睡够觉、白天专注，把每一道卡壳的题彻底拆明白。\n\n大连已经入冬啦，早上出门喝口热豆浆或热牛奶，别空腹顶着海风跑去学校。",
+      "signOff": "永远支持你的爸爸"
+    }
+  ],
+  "majors": [
+    {
+      "id": "major-ai-cs",
+      "name": "人工智能与计算机科学",
+      "englishName": "Artificial Intelligence & Computer Science",
+      "field": "工学 / 前沿科技",
+      "heatTag": "时代核心引擎",
+      "summary": "研究如何让计算机理解世界、推理决策并打造改变生活的软件与智能系统。",
+      "whatYouLearn": [
+        "高等数学、线性代数、概率论（AI 的底层语言）",
+        "数据结构与算法、操作系统、计算机网络",
+        "机器学习、深度学习、大语言模型与智能体系统"
+      ],
+      "bestFor": [
+        "喜欢把复杂问题拆成清晰步骤、享受“跑通代码”成就感",
+        "对新技术充满好奇心，愿意持续自学与迭代"
+      ],
+      "subjectLink": "高中数学逻辑思维、物理建模能力以及英语阅读（前沿论文多为英文）非常加分。",
+      "careerPaths": [
+        "AI 算法 / 大模型应用工程师",
+        "全栈软件工程师 / 系统架构师",
+        "科研读博、AI 产品经理或科技创业"
+      ],
+      "topUniversities": ["清华大学", "北京大学", "浙江大学", "上海交通大学", "南京大学", "哈尔滨工业大学"],
+      "dadTip": "AI 时代不需要每个人都去造底层芯片，但懂 AI + 懂一个真实行业（如医疗、金融、设计）的人会特别稀缺。高二先把数学和英语底子打牢，路会越走越宽。"
+    },
+    {
+      "id": "major-hci-design",
+      "name": "数字媒体与人机交互设计",
+      "englishName": "Digital Media & Human-Computer Interaction",
+      "field": "交叉学科 / 设计×科技",
+      "heatTag": "感性与理性结合",
+      "summary": "站在“人与科技”的十字路口，研究怎么把复杂技术做成温暖、顺手、好看的产品体验。",
+      "whatYouLearn": [
+        "交互设计原理、信息可视化、用户研究与心理学",
+        "前端界面原型开发、空间交互与 AIGC 创意工具",
+        "叙事设计、审美素养与跨团队项目实践"
+      ],
+      "bestFor": [
+        "既有细腻的审美和共情力，又不排斥逻辑与数字工具",
+        "喜欢观察生活中的小细节，总忍不住想“如果这里改一下会更好用”"
+      ],
+      "subjectLink": "文理兼修优势大：语文/人文表达助力洞察用户，数学与信息技术助力落地原型。",
+      "careerPaths": [
+        "体验设计师（UX/UI）与设计系统专家",
+        "互联网 / AI 产品设计师与产品经理",
+        "数字展陈、游戏交互或海外 HCI 名校深造"
+      ],
+      "topUniversities": ["浙江大学", "同济大学", "清华大学", "中国传媒大学", "江南大学", "湖南大学"],
+      "dadTip": "AI 越强大，越需要懂“人的感受”的桥梁型人才。如果你既喜欢美学又喜欢折腾新鲜数码产品，这个跨界方向很有意思！"
+    },
+    {
+      "id": "major-fintech-econ",
+      "name": "金融科技与经济学",
+      "englishName": "FinTech & Economics",
+      "field": "经管 / 数据商科",
+      "heatTag": "商业洞察 + 数据分析",
+      "summary": "理解资金、市场与社会资源如何流动，并用量化数据与智能工具做更理性的商业判断。",
+      "whatYouLearn": [
+        "微观/宏观经济学、公司金融、财务报表分析",
+        "计量经济学、Python 数据分析与金融风险建模",
+        "全球贸易、国际金融市场与商业案例研讨"
+      ],
+      "bestFor": [
+        "关心真实世界的新闻、品牌、商业趋势与城市发展",
+        "善于沟通表达，同时对数字规律保持敏感"
+      ],
+      "subjectLink": "数学统计与逻辑推理是核心，英语能力直接决定能否轻松接轨国际化平台。",
+      "careerPaths": [
+        "商业分析师 / 数据策略师 / 咨询顾问",
+        "银行、券商、基金投研或企业战略财务",
+        "跨境电商与跨国企业管培生"
+      ],
+      "topUniversities": ["北京大学", "复旦大学", "上海财经大学", "对外经济贸易大学", "厦门大学", "南开大学"],
+      "dadTip": "传统纯商科竞争激烈，但“商科 + 数据/外语”的复合能力在全球（包括东南亚和国内一线城市）都很吃香。"
+    },
+    {
+      "id": "major-psychology-cog",
+      "name": "心理学与认知科学",
+      "englishName": "Psychology & Cognitive Science",
+      "field": "理学 / 脑科学交叉",
+      "heatTag": "探索人类心智",
+      "summary": "不是简单的“猜心思”，而是用严谨实验、统计与脑科学方法研究记忆、情绪、学习与决策。",
+      "whatYouLearn": [
+        "普通心理学、发展与教育心理学、社会心理学",
+        "实验设计与心理统计学、脑成像与神经科学导论",
+        "临床咨询基础或组织行为与用户体验研究"
+      ],
+      "bestFor": [
+        "对人的内心世界、成长规律和群体行为充满好奇",
+        "既有温柔倾听的同理心，也愿意用科学实验验证猜想"
+      ],
+      "subjectLink": "生物、数学统计和语文阅读理解都很相关，许多名校心理学授予理学学士学位。",
+      "careerPaths": [
+        "心理咨询与心理健康教育（通常建议读研深造）",
+        "互联网用户研究员（UX Research）与人才发展",
+        "脑科学 / 认知人工智能跨学科研究"
+      ],
+      "topUniversities": ["北京师范大学", "北京大学", "华东师范大学", "浙江大学", "华南师范大学", "西南大学"],
+      "dadTip": "随着社会节奏变快，心理健康和“人机心理交互”正变得越来越重要。这个专业很适合静下心来走深造路线。"
+    },
+    {
+      "id": "major-law-ir",
+      "name": "法学与涉外法治",
+      "englishName": "Law & International Legal Studies",
+      "field": "法学 / 社会规则",
+      "heatTag": "思辨与规则守护",
+      "summary": "系统学习现代社会运行的规则体系，在商业合作、知识产权、AI 伦理与跨境交易中保驾护航。",
+      "whatYouLearn": [
+        "民法、刑法、宪法、商法与国际经济法",
+        "法律文书写作、案例检索、模拟法庭辩论",
+        "涉外合规、数据隐私法与知识产权保护"
+      ],
+      "bestFor": [
+        "阅读和写作能力扎实，逻辑严密、有正义感与条理性",
+        "喜欢在复杂事实中抽丝剥茧、抓住关键争议点"
+      ],
+      "subjectLink": "语文思辨写作、历史/政治背景与扎实的英文阅读能力（涉外法务极度看重英语）都是强项。",
+      "careerPaths": [
+        "执业律师（知识产权、涉外并购、科技合规）",
+        "跨国企业法务 / 数据合规官",
+        "法院、检察院等司法系统或国际组织"
+      ],
+      "topUniversities": ["中国政法大学", "中国人民大学", "北京大学", "华东政法大学", "武汉大学", "西南政法大学"],
+      "dadTip": "爸爸在马来西亚做项目深有体会：中国企业出海东南亚和全球，懂中国法又懂英文和国际商法的涉外法律人才特别抢手！"
+    },
+    {
+      "id": "major-biomed",
+      "name": "生物医学工程与生命科学",
+      "englishName": "Biomedical Engineering & Life Sciences",
+      "field": "医工交叉 / 大健康",
+      "heatTag": "守护生命的长坡厚雪",
+      "summary": "融合生物学、医学与工程技术，研发更精准的医疗影像、可穿戴健康设备、新药与生物材料。",
+      "whatYouLearn": [
+        "分子生物学、细胞生物学、人体解剖与生理学",
+        "生物信息学、医学图像处理与智能医疗仪器",
+        "实验室科研规范与临床转化思维"
+      ],
+      "bestFor": [
+        "对生命奥秘有敬畏心，希望自己的工作能直接帮助他人健康",
+        "有耐心、细心，能够享受长期深耕与实验探索"
+      ],
+      "subjectLink": "生物、化学与物理（医工方向）是最直接的基石学科。",
+      "careerPaths": [
+        "医疗器械 / 智慧医疗研发工程师",
+        "创新药企生物信息分析与临床研究",
+        "硕博深造进入高校或生命科学研究院"
+      ],
+      "topUniversities": ["上海交通大学", "东南大学", "华中科技大学", "清华大学", "北京大学", "复旦大学"],
+      "dadTip": "“AI + 生命科学”被很多科学家视为未来二十年最大的突破口之一，适合有耐心规划读研深造的同学。"
+    }
+  ],
+  "readings": [
+    {
+      "id": "reading-2026-01",
+      "title": "Why Deep Rest Is a Hidden Superpower for High School Learners",
+      "chineseTitle": "为什么深度休息，是高中生最容易忽略的隐藏超能力",
+      "topic": "学习科学 · 外刊精读",
+      "difficulty": "高二进阶 · CET-4 / 高考拔高",
+      "readMinutes": 4,
+      "publishedAt": "2026-11-28",
+      "sourceNote": "爸爸用本地 AI 结合神经科学学习研究改写整理",
+      "englishParagraphs": [
+        "Many ambitious students treat sleep as a luxury to be traded for one more practice test. Yet neuroscience tells a surprisingly different story: the brain does not truly lock in complex formulas or new vocabulary while your eyes are glued to a textbook, but during the quiet hours when you sleep.",
+        "During deep sleep, the hippocampus replays newly learned patterns and transfers them to long-term storage in the neocortex. Researchers call this process memory consolidation. In simple terms, studying loads the groceries into the kitchen, while sleep actually organizes them neatly onto the shelves.",
+        "Even short, deliberate breaks during an evening study session help. Stepping away from your desk for ten minutes without scrolling on a phone allows your default mode network to connect ideas in the background. When you return, a stubborn math problem often looks remarkably clearer."
+      ],
+      "chineseParagraphs": [
+        "许多有上进心的学生会把睡眠当成一种“奢侈品”，宁愿拿它去多换一套模拟卷。然而神经科学却揭示了一个截然不同的真相：大脑真正牢牢记住复杂公式和新单词的时刻，并不是你紧盯课本的时候，而是你安静入睡的夜晚。",
+        "在深度睡眠阶段，大脑的海马体会不断回放白天新学到的知识模式，并将它们转存到大脑新皮层的长期记忆库中。研究者将这一过程称为“记忆巩固”。用通俗的话说，学习就像把刚买的食材搬进厨房，而睡眠才是把它们井井有条归位到货架上的过程。",
+        "哪怕是晚自习期间短暂而有意识的休息也非常有效。离开书桌十分钟、先不刷手机，会让大脑的“默认模式网络”在后台悄悄把零散思路串联起来。等你坐回书桌时，那道刚才卡壳的数学题往往会突然变得豁然开朗。"
+      ],
+      "vocab": [
+        {
+          "word": "luxury",
+          "phonetic": "/ˈlʌkʃəri/",
+          "meaning": "n. 奢侈品；难得的享受",
+          "example": "Good sleep is a biological necessity, not a luxury."
+        },
+        {
+          "word": "consolidation",
+          "phonetic": "/kənˌsɒlɪˈdeɪʃn/",
+          "meaning": "n. 巩固；强化（动词 consolidate）",
+          "example": "Reviewing notes before bed supports memory consolidation."
+        },
+        {
+          "word": "deliberate",
+          "phonetic": "/dɪˈlɪbərət/",
+          "meaning": "adj. 有意识的；刻意的；从容的",
+          "example": "Taking a deliberate ten-minute walk refreshes your focus."
+        },
+        {
+          "word": "stubborn",
+          "phonetic": "/ˈstʌbən/",
+          "meaning": "adj. 棘手的；顽固的",
+          "example": "She finally cracked a stubborn physics problem after dinner."
+        },
+        {
+          "word": "remarkably",
+          "phonetic": "/rɪˈmɑːkəbli/",
+          "meaning": "adv. 显著地；出乎意料地",
+          "example": "Her spoken English improved remarkably over the summer."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does the author compare studying and sleeping to groceries and shelves?",
+          "hint": "从“输入信息”与“整理归档进长期记忆”的比喻角度理解（记忆巩固 memory consolidation）。"
+        },
+        {
+          "prompt": "Try rewriting this sentence with 'not ... but ...': 真正让人进步的不是盲目刷题，而是反思错题。",
+          "hint": "参考句式：What truly drives progress is not blind practice, but thoughtful reflection on mistakes."
+        }
+      ]
+    },
+    {
+      "id": "reading-2026-02",
+      "title": "Two Cities, One Horizon: How Tropical Monsoons Differ from Coastal Winters",
+      "chineseTitle": "两座城，同一片天际线：热带季风与北方海滨之冬",
+      "topic": "地理人文 · 双城视角",
+      "difficulty": "高二同步 · 高考阅读标准",
+      "readMinutes": 4,
+      "publishedAt": "2026-11-21",
+      "sourceNote": "结合大连与吉隆坡气候特点定制的双城英文短文",
+      "englishParagraphs": [
+        "If you draw a straight line south from the misty coastline of Dalian to the skyline of Kuala Lumpur, you cross more than thirty-five degrees of latitude—yet never change your watch. Both cities share the same hour on the clock, even as their seasons tell entirely opposite stories.",
+        "In late November, chilly northern winds sweep across Xinghai Bay, reminding students to button up their coats on the way to morning class. Thousands of kilometers away near the equator, Kuala Lumpur greets the afternoon with brief, dramatic rainstorms that cool the streets before revealing a vivid golden sunset.",
+        "Climate shapes not only what people wear, but also how communities gather. From steaming seafood noodles in Liaoning to fragrant banana-leaf rice in Malaysia, every regional dish is a quiet conversation between geography, weather, and human warmth."
+      ],
+      "chineseParagraphs": [
+        "如果从薄雾轻笼的大连海岸线一路向南画一条直线直抵吉隆坡天际线，你会跨越超过三十五个纬度——却完全不需要拨动手表。尽管两座城市的季节讲述着截然不同的故事，它们却共享着时钟上的同一个刻度。",
+        "十一月下旬，凛冽的北风掠过星海湾，提醒着清晨去上学的学生们扣紧外套。而在数千公里外靠近赤道的吉隆坡，午后常常迎来一场短暂而磅礴的热带骤雨，给街道降完温后，又在傍晚摊开一片绚烂的金橘色晚霞。",
+        "气候塑造的不仅是人们的穿着，更塑造着人间烟火的相聚方式。从辽宁热气腾腾的海鲜焖面，到马来西亚香气四溢的芭蕉叶椰浆饭，每一道风味美食都是地理、天气与人间温情之间的一场静谧对话。"
+      ],
+      "vocab": [
+        {
+          "word": "latitude",
+          "phonetic": "/ˈlætɪtjuːd/",
+          "meaning": "n. 纬度（对应 longitude 经度）",
+          "example": "Dalian lies at a much higher latitude than Kuala Lumpur."
+        },
+        {
+          "word": "sweep across",
+          "phonetic": "/swiːp əˈkrɒs/",
+          "meaning": "phr. 席卷；拂过",
+          "example": "A crisp sea breeze swept across the harbor at dusk."
+        },
+        {
+          "word": "dramatic",
+          "phonetic": "/drəˈmætɪk/",
+          "meaning": "adj. 引人注目的；剧烈的；富有戏剧性的",
+          "example": "Tropical storms often end with a dramatic sunset."
+        },
+        {
+          "word": "vivid",
+          "phonetic": "/ˈvɪvɪd/",
+          "meaning": "adj. 鲜艳的；生动的",
+          "example": "She painted a vivid picture of university life in her essay."
+        },
+        {
+          "word": "fragrant",
+          "phonetic": "/ˈfreɪɡrənt/",
+          "meaning": "adj. 芳香的；香气扑鼻的",
+          "example": "The kitchen was filled with the fragrant aroma of jasmine tea."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Find a sentence in Paragraph 3 that works wonderfully as a closing line in a Gaokao essay about food or culture.",
+          "hint": "重点品味最后一句：every regional dish is a quiet conversation between geography, weather, and human warmth."
+        }
+      ]
+    }
+  ]
+}

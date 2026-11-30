@@ -1,0 +1,119 @@
+[
+  {
+    "id": "watch-001",
+    "title": "沙丘 2",
+    "originalTitle": "Dune: Part Two",
+    "year": 2024,
+    "category": "科幻大片",
+    "status": "等放假一起看",
+    "addedBy": "爸爸",
+    "addedAt": "2026-11-18",
+    "platform": "4K 家庭影院",
+    "note": "汉斯·季默配乐加沙漠史诗画面，一定要留到寒假回家用客厅大电视和音响一家三口一起震撼一遍！"
+  },
+  {
+    "id": "watch-002",
+    "title": "奥德赛",
+    "originalTitle": "The Odyssey",
+    "year": 2026,
+    "category": "科幻大片",
+    "status": "等放假一起看",
+    "addedBy": "爸爸",
+    "addedAt": "2026-11-20",
+    "platform": "院线 / 蓝光",
+    "note": "诺兰新片，史诗奇幻大银幕必看，提前占好寒暑假团聚头排位置。"
+  },
+  {
+    "id": "watch-003",
+    "title": "抓娃娃",
+    "originalTitle": "Successor",
+    "year": 2024,
+    "category": "沈腾/国产喜剧",
+    "status": "已刷完",
+    "addedBy": "妈妈",
+    "addedAt": "2026-11-19",
+    "platform": "爱奇艺 / 腾讯视频",
+    "rating": 4,
+    "note": "沈腾和马丽一搭档笑点就稳了，看完咱们还顺便讨论了一波家庭教育方式，哈哈哈。",
+    "familyNotes": [
+      { "author": "女儿", "text": "笑到肚子疼，好在咱爸妈没给我安排“楚门的世界”！" },
+      { "author": "妈妈", "text": "笑中带点小思考，很适合全家一起放松看。" }
+    ]
+  },
+  {
+    "id": "watch-004",
+    "title": "信号",
+    "originalTitle": "Signal (시그널)",
+    "year": 2016,
+    "category": "韩国电影/韩剧",
+    "status": "等放假一起看",
+    "addedBy": "女儿",
+    "addedAt": "2026-11-21",
+    "platform": "Netflix",
+    "note": "跨时空对讲机破案神剧！平时高二学业紧不敢熬夜追，先存着寒假和爸妈一起刷。"
+  },
+  {
+    "id": "watch-005",
+    "title": "利刃出鞘 3：亡者苏醒",
+    "originalTitle": "Wake Up Dead Man: A Knives Out Mystery",
+    "year": 2025,
+    "category": "悬疑推理",
+    "status": "等放假一起看",
+    "addedBy": "妈妈",
+    "addedAt": "2026-11-23",
+    "platform": "Netflix",
+    "note": "丹尼尔·克雷格大侦探第三部，推理节奏紧凑又不吓人，最适合周末窝沙发一边猜凶手一边吃水果。"
+  },
+  {
+    "id": "watch-006",
+    "title": "复仇者联盟：毁灭日",
+    "originalTitle": "Avengers: Doomsday",
+    "year": 2026,
+    "category": "科幻大片",
+    "status": "想看",
+    "addedBy": "爸爸",
+    "addedAt": "2026-11-25",
+    "platform": "院线 / Disney+",
+    "note": "小罗伯特·唐尼回归漫威的新篇章，上映后看看能不能寒假一起去 IMAX 厅过把瘾。"
+  },
+  {
+    "id": "watch-007",
+    "title": "苦尽柑来遇见你",
+    "originalTitle": "When Life Gives You Tangerines",
+    "year": 2025,
+    "category": "韩国电影/韩剧",
+    "status": "想看",
+    "addedBy": "妈妈",
+    "addedAt": "2026-11-27",
+    "platform": "Netflix",
+    "note": "济州岛海边温情年代剧，口碑超高，据说纸巾要备足，等有空和女儿慢慢追。"
+  },
+  {
+    "id": "watch-008",
+    "title": "飞驰人生 2",
+    "originalTitle": "Pegasus 2",
+    "year": 2024,
+    "category": "沈腾/国产喜剧",
+    "status": "已刷完",
+    "addedBy": "爸爸",
+    "addedAt": "2026-11-15",
+    "platform": "优酷 / 芒果TV",
+    "rating": 5,
+    "note": "巴音布鲁克最后一程燃爆了！既有沈腾式幽默又有普通人坚持热爱的感动。",
+    "familyNotes": [
+      { "author": "爸爸", "text": "后半段拉力赛看得手心冒汗，非常适合学习累了提提气。" }
+    ]
+  },
+  {
+    "id": "watch-009",
+    "title": "幕府将军",
+    "originalTitle": "Shōgun",
+    "year": 2024,
+    "category": "Netflix / Disney+ 精选",
+    "status": "想看",
+    "addedBy": "爸爸",
+    "addedAt": "2026-11-28",
+    "platform": "Disney+",
+    "note": "电影级摄影与服化道，历史权谋拍得极克制精致，适合对历史人文感兴趣的周末细看。"
+  }
+]

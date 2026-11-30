@@ -1,0 +1,29 @@
+{
+  "siteTitle": "星海与吉隆坡",
+  "subtitle": "Dalian ↔ KL · 跨越山海的私密家庭云端小站",
+  "distanceKm": 4430,
+  "sameTimezoneNote": "虽隔 4,430 公里，但大连与吉隆坡同在 UTC+8 时区，抬头看表，我们在同一分钟里彼此惦记。",
+  "cities": {
+    "dalian": {
+      "name": "大连",
+      "landmark": "星海湾 · 家",
+      "timezone": "Asia/Shanghai",
+      "members": "妈妈 & 女儿"
+    },
+    "kl": {
+      "name": "吉隆坡",
+      "landmark": "Kuala Lumpur · 爸爸驻地",
+      "timezone": "Asia/Kuala_Lumpur",
+      "members": "爸爸"
+    }
+  },
+  "familyMembers": ["爸爸", "妈妈", "女儿"],
+  "gaokao": {
+    "targetDate": "2028-06-07T09:00:00+08:00",
+    "targetYear": 2028,
+    "currentGrade": "高二",
+    "stageStartDate": "2026-09-01",
+    "milestoneLabel": "高二扎根 · 高三冲刺 · 2028 盛夏圆梦"
+  },
+  "welcomeNote": "这里只属于我们一家三口。大连降温记得加衣，爸爸在吉隆坡把每天的晚霞、球场蓝天和想一起看的电影都存进这里，等寒暑假团聚，我们一部一部刷过去。"
+}
